@@ -78,3 +78,4 @@ git push origin main
 Proyecto desarrollado aplicando conceptos de Big Data, Python y bases de datos NoSQL.
 Jhonatan Valdivia Mosqueira
 Fecha: 07/10/2026
+xd
